@@ -1,0 +1,15 @@
+﻿{
+    "symbols":  [
+                    "sh600114"
+                ],
+    "refresh_seconds":  8,
+    "always_on_top":  true,
+    "click_through":  false,
+    "proxy":  "",
+    "alerts":  {
+                   "sh600114":  {
+                                    "above":  null,
+                                    "below":  null
+                                }
+               }
+}
